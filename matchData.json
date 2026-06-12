@@ -1,0 +1,834 @@
+[
+    {
+        "uid": "20260611T140000-MEXICOvSOUTHA@worldcup2026",
+        "start": "20260611T140000",
+        "end": "20260611T160000",
+        "summary": "Mexico vs South Africa",
+        "description": "Group A",
+        "location": "Mexico City"
+    },
+    {
+        "uid": "20260611T210000-SOUTHKvCZECHR@worldcup2026",
+        "start": "20260611T210000",
+        "end": "20260611T230000",
+        "summary": "South Korea vs Czech Republic",
+        "description": "Group A",
+        "location": "Guadalajara (Zapopan)"
+    },
+    {
+        "uid": "20260618T110000-CZECHRvSOUTHA@worldcup2026",
+        "start": "20260618T110000",
+        "end": "20260618T130000",
+        "summary": "Czech Republic vs South Africa",
+        "description": "Group A",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "20260618T200000-MEXICOvSOUTHK@worldcup2026",
+        "start": "20260618T200000",
+        "end": "20260618T220000",
+        "summary": "Mexico vs South Korea",
+        "description": "Group A",
+        "location": "Guadalajara (Zapopan)"
+    },
+    {
+        "uid": "20260624T200000-CZECHRvMEXICO@worldcup2026",
+        "start": "20260624T200000",
+        "end": "20260624T220000",
+        "summary": "Czech Republic vs Mexico",
+        "description": "Group A",
+        "location": "Mexico City"
+    },
+    {
+        "uid": "20260624T200000-SOUTHAvSOUTHK@worldcup2026",
+        "start": "20260624T200000",
+        "end": "20260624T220000",
+        "summary": "South Africa vs South Korea",
+        "description": "Group A",
+        "location": "Monterrey (Guadalupe)"
+    },
+    {
+        "uid": "20260612T140000-CANADAvBOSNIA@worldcup2026",
+        "start": "20260612T140000",
+        "end": "20260612T160000",
+        "summary": "Canada vs Bosnia & Herzegovina",
+        "description": "Group B",
+        "location": "Toronto"
+    },
+    {
+        "uid": "20260613T140000-QATARvSWITZE@worldcup2026",
+        "start": "20260613T140000",
+        "end": "20260613T160000",
+        "summary": "Qatar vs Switzerland",
+        "description": "Group B",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "20260618T140000-SWITZEvBOSNIA@worldcup2026",
+        "start": "20260618T140000",
+        "end": "20260618T160000",
+        "summary": "Switzerland vs Bosnia & Herzegovina",
+        "description": "Group B",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "20260618T170000-CANADAvQATAR@worldcup2026",
+        "start": "20260618T170000",
+        "end": "20260618T190000",
+        "summary": "Canada vs Qatar",
+        "description": "Group B",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "20260624T140000-SWITZEvCANADA@worldcup2026",
+        "start": "20260624T140000",
+        "end": "20260624T160000",
+        "summary": "Switzerland vs Canada",
+        "description": "Group B",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "20260624T140000-BOSNIAvQATAR@worldcup2026",
+        "start": "20260624T140000",
+        "end": "20260624T160000",
+        "summary": "Bosnia & Herzegovina vs Qatar",
+        "description": "Group B",
+        "location": "Seattle"
+    },
+    {
+        "uid": "20260613T170000-BRAZILvMOROCC@worldcup2026",
+        "start": "20260613T170000",
+        "end": "20260613T190000",
+        "summary": "Brazil vs Morocco",
+        "description": "Group C",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "20260613T200000-HAITIvSCOTLA@worldcup2026",
+        "start": "20260613T200000",
+        "end": "20260613T220000",
+        "summary": "Haiti vs Scotland",
+        "description": "Group C",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "20260619T170000-SCOTLAvMOROCC@worldcup2026",
+        "start": "20260619T170000",
+        "end": "20260619T190000",
+        "summary": "Scotland vs Morocco",
+        "description": "Group C",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "20260619T193000-BRAZILvHAITI@worldcup2026",
+        "start": "20260619T193000",
+        "end": "20260619T213000",
+        "summary": "Brazil vs Haiti",
+        "description": "Group C",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "20260624T170000-SCOTLAvBRAZIL@worldcup2026",
+        "start": "20260624T170000",
+        "end": "20260624T190000",
+        "summary": "Scotland vs Brazil",
+        "description": "Group C",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "20260624T170000-MOROCCvHAITI@worldcup2026",
+        "start": "20260624T170000",
+        "end": "20260624T190000",
+        "summary": "Morocco vs Haiti",
+        "description": "Group C",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "20260612T200000-USAvPARAGU@worldcup2026",
+        "start": "20260612T200000",
+        "end": "20260612T220000",
+        "summary": "USA vs Paraguay",
+        "description": "Group D",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "20260613T230000-AUSTRAvTURKEY@worldcup2026",
+        "start": "20260613T230000",
+        "end": "20260614T010000",
+        "summary": "Australia vs Turkey",
+        "description": "Group D",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "20260619T140000-USAvAUSTRA@worldcup2026",
+        "start": "20260619T140000",
+        "end": "20260619T160000",
+        "summary": "USA vs Australia",
+        "description": "Group D",
+        "location": "Seattle"
+    },
+    {
+        "uid": "20260619T220000-TURKEYvPARAGU@worldcup2026",
+        "start": "20260619T220000",
+        "end": "20260620T000000",
+        "summary": "Turkey vs Paraguay",
+        "description": "Group D",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "20260625T210000-TURKEYvUSA@worldcup2026",
+        "start": "20260625T210000",
+        "end": "20260625T230000",
+        "summary": "Turkey vs USA",
+        "description": "Group D",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "20260625T210000-PARAGUvAUSTRA@worldcup2026",
+        "start": "20260625T210000",
+        "end": "20260625T230000",
+        "summary": "Paraguay vs Australia",
+        "description": "Group D",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "20260614T120000-GERMANvCURAAO@worldcup2026",
+        "start": "20260614T120000",
+        "end": "20260614T140000",
+        "summary": "Germany vs Curaçao",
+        "description": "Group E",
+        "location": "Houston"
+    },
+    {
+        "uid": "20260614T180000-IVORYCvECUADO@worldcup2026",
+        "start": "20260614T180000",
+        "end": "20260614T200000",
+        "summary": "Ivory Coast vs Ecuador",
+        "description": "Group E",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "20260620T150000-GERMANvIVORYC@worldcup2026",
+        "start": "20260620T150000",
+        "end": "20260620T170000",
+        "summary": "Germany vs Ivory Coast",
+        "description": "Group E",
+        "location": "Toronto"
+    },
+    {
+        "uid": "20260620T190000-ECUADOvCURAAO@worldcup2026",
+        "start": "20260620T190000",
+        "end": "20260620T210000",
+        "summary": "Ecuador vs Curaçao",
+        "description": "Group E",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "20260625T150000-CURAAOvIVORYC@worldcup2026",
+        "start": "20260625T150000",
+        "end": "20260625T170000",
+        "summary": "Curaçao vs Ivory Coast",
+        "description": "Group E",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "20260625T150000-ECUADOvGERMAN@worldcup2026",
+        "start": "20260625T150000",
+        "end": "20260625T170000",
+        "summary": "Ecuador vs Germany",
+        "description": "Group E",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "20260614T150000-NETHERvJAPAN@worldcup2026",
+        "start": "20260614T150000",
+        "end": "20260614T170000",
+        "summary": "Netherlands vs Japan",
+        "description": "Group F",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "20260614T210000-SWEDENvTUNISI@worldcup2026",
+        "start": "20260614T210000",
+        "end": "20260614T230000",
+        "summary": "Sweden vs Tunisia",
+        "description": "Group F",
+        "location": "Monterrey (Guadalupe)"
+    },
+    {
+        "uid": "20260620T120000-NETHERvSWEDEN@worldcup2026",
+        "start": "20260620T120000",
+        "end": "20260620T140000",
+        "summary": "Netherlands vs Sweden",
+        "description": "Group F",
+        "location": "Houston"
+    },
+    {
+        "uid": "20260620T230000-TUNISIvJAPAN@worldcup2026",
+        "start": "20260620T230000",
+        "end": "20260621T010000",
+        "summary": "Tunisia vs Japan",
+        "description": "Group F",
+        "location": "Monterrey (Guadalupe)"
+    },
+    {
+        "uid": "20260625T180000-JAPANvSWEDEN@worldcup2026",
+        "start": "20260625T180000",
+        "end": "20260625T200000",
+        "summary": "Japan vs Sweden",
+        "description": "Group F",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "20260625T180000-TUNISIvNETHER@worldcup2026",
+        "start": "20260625T180000",
+        "end": "20260625T200000",
+        "summary": "Tunisia vs Netherlands",
+        "description": "Group F",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "20260615T140000-BELGIUvEGYPT@worldcup2026",
+        "start": "20260615T140000",
+        "end": "20260615T160000",
+        "summary": "Belgium vs Egypt",
+        "description": "Group G",
+        "location": "Seattle"
+    },
+    {
+        "uid": "20260615T200000-IRANvNEWZEA@worldcup2026",
+        "start": "20260615T200000",
+        "end": "20260615T220000",
+        "summary": "Iran vs New Zealand",
+        "description": "Group G",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "20260621T140000-BELGIUvIRAN@worldcup2026",
+        "start": "20260621T140000",
+        "end": "20260621T160000",
+        "summary": "Belgium vs Iran",
+        "description": "Group G",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "20260621T200000-NEWZEAvEGYPT@worldcup2026",
+        "start": "20260621T200000",
+        "end": "20260621T220000",
+        "summary": "New Zealand vs Egypt",
+        "description": "Group G",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "20260626T220000-EGYPTvIRAN@worldcup2026",
+        "start": "20260626T220000",
+        "end": "20260627T000000",
+        "summary": "Egypt vs Iran",
+        "description": "Group G",
+        "location": "Seattle"
+    },
+    {
+        "uid": "20260626T220000-NEWZEAvBELGIU@worldcup2026",
+        "start": "20260626T220000",
+        "end": "20260627T000000",
+        "summary": "New Zealand vs Belgium",
+        "description": "Group G",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "20260615T110000-SPAINvCAPEVE@worldcup2026",
+        "start": "20260615T110000",
+        "end": "20260615T130000",
+        "summary": "Spain vs Cape Verde",
+        "description": "Group H",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "20260615T170000-SAUDIAvURUGUA@worldcup2026",
+        "start": "20260615T170000",
+        "end": "20260615T190000",
+        "summary": "Saudi Arabia vs Uruguay",
+        "description": "Group H",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "20260621T110000-SPAINvSAUDIA@worldcup2026",
+        "start": "20260621T110000",
+        "end": "20260621T130000",
+        "summary": "Spain vs Saudi Arabia",
+        "description": "Group H",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "20260621T170000-URUGUAvCAPEVE@worldcup2026",
+        "start": "20260621T170000",
+        "end": "20260621T190000",
+        "summary": "Uruguay vs Cape Verde",
+        "description": "Group H",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "20260626T190000-CAPEVEvSAUDIA@worldcup2026",
+        "start": "20260626T190000",
+        "end": "20260626T210000",
+        "summary": "Cape Verde vs Saudi Arabia",
+        "description": "Group H",
+        "location": "Houston"
+    },
+    {
+        "uid": "20260626T190000-URUGUAvSPAIN@worldcup2026",
+        "start": "20260626T190000",
+        "end": "20260626T210000",
+        "summary": "Uruguay vs Spain",
+        "description": "Group H",
+        "location": "Guadalajara (Zapopan)"
+    },
+    {
+        "uid": "20260616T140000-FRANCEvSENEGA@worldcup2026",
+        "start": "20260616T140000",
+        "end": "20260616T160000",
+        "summary": "France vs Senegal",
+        "description": "Group I",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "20260616T170000-IRAQvNORWAY@worldcup2026",
+        "start": "20260616T170000",
+        "end": "20260616T190000",
+        "summary": "Iraq vs Norway",
+        "description": "Group I",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "20260622T160000-FRANCEvIRAQ@worldcup2026",
+        "start": "20260622T160000",
+        "end": "20260622T180000",
+        "summary": "France vs Iraq",
+        "description": "Group I",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "20260622T190000-NORWAYvSENEGA@worldcup2026",
+        "start": "20260622T190000",
+        "end": "20260622T210000",
+        "summary": "Norway vs Senegal",
+        "description": "Group I",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "20260626T140000-NORWAYvFRANCE@worldcup2026",
+        "start": "20260626T140000",
+        "end": "20260626T160000",
+        "summary": "Norway vs France",
+        "description": "Group I",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "20260626T140000-SENEGAvIRAQ@worldcup2026",
+        "start": "20260626T140000",
+        "end": "20260626T160000",
+        "summary": "Senegal vs Iraq",
+        "description": "Group I",
+        "location": "Toronto"
+    },
+    {
+        "uid": "20260616T200000-ARGENTvALGERI@worldcup2026",
+        "start": "20260616T200000",
+        "end": "20260616T220000",
+        "summary": "Argentina vs Algeria",
+        "description": "Group J",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "20260616T230000-AUSTRIvJORDAN@worldcup2026",
+        "start": "20260616T230000",
+        "end": "20260617T010000",
+        "summary": "Austria vs Jordan",
+        "description": "Group J",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "20260622T120000-ARGENTvAUSTRI@worldcup2026",
+        "start": "20260622T120000",
+        "end": "20260622T140000",
+        "summary": "Argentina vs Austria",
+        "description": "Group J",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "20260622T220000-JORDANvALGERI@worldcup2026",
+        "start": "20260622T220000",
+        "end": "20260623T000000",
+        "summary": "Jordan vs Algeria",
+        "description": "Group J",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "20260627T210000-ALGERIvAUSTRI@worldcup2026",
+        "start": "20260627T210000",
+        "end": "20260627T230000",
+        "summary": "Algeria vs Austria",
+        "description": "Group J",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "20260627T210000-JORDANvARGENT@worldcup2026",
+        "start": "20260627T210000",
+        "end": "20260627T230000",
+        "summary": "Jordan vs Argentina",
+        "description": "Group J",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "20260617T120000-PORTUGvDRCONG@worldcup2026",
+        "start": "20260617T120000",
+        "end": "20260617T140000",
+        "summary": "Portugal vs DR Congo",
+        "description": "Group K",
+        "location": "Houston"
+    },
+    {
+        "uid": "20260617T210000-UZBEKIvCOLOMB@worldcup2026",
+        "start": "20260617T210000",
+        "end": "20260617T230000",
+        "summary": "Uzbekistan vs Colombia",
+        "description": "Group K",
+        "location": "Mexico City"
+    },
+    {
+        "uid": "20260623T120000-PORTUGvUZBEKI@worldcup2026",
+        "start": "20260623T120000",
+        "end": "20260623T140000",
+        "summary": "Portugal vs Uzbekistan",
+        "description": "Group K",
+        "location": "Houston"
+    },
+    {
+        "uid": "20260623T210000-COLOMBvDRCONG@worldcup2026",
+        "start": "20260623T210000",
+        "end": "20260623T230000",
+        "summary": "Colombia vs DR Congo",
+        "description": "Group K",
+        "location": "Guadalajara (Zapopan)"
+    },
+    {
+        "uid": "20260627T183000-COLOMBvPORTUG@worldcup2026",
+        "start": "20260627T183000",
+        "end": "20260627T203000",
+        "summary": "Colombia vs Portugal",
+        "description": "Group K",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "20260627T183000-DRCONGvUZBEKI@worldcup2026",
+        "start": "20260627T183000",
+        "end": "20260627T203000",
+        "summary": "DR Congo vs Uzbekistan",
+        "description": "Group K",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "20260617T150000-ENGLANvCROATI@worldcup2026",
+        "start": "20260617T150000",
+        "end": "20260617T170000",
+        "summary": "England vs Croatia",
+        "description": "Group L",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "20260617T180000-GHANAvPANAMA@worldcup2026",
+        "start": "20260617T180000",
+        "end": "20260617T200000",
+        "summary": "Ghana vs Panama",
+        "description": "Group L",
+        "location": "Toronto"
+    },
+    {
+        "uid": "20260623T150000-ENGLANvGHANA@worldcup2026",
+        "start": "20260623T150000",
+        "end": "20260623T170000",
+        "summary": "England vs Ghana",
+        "description": "Group L",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "20260623T180000-PANAMAvCROATI@worldcup2026",
+        "start": "20260623T180000",
+        "end": "20260623T200000",
+        "summary": "Panama vs Croatia",
+        "description": "Group L",
+        "location": "Toronto"
+    },
+    {
+        "uid": "20260627T160000-PANAMAvENGLAN@worldcup2026",
+        "start": "20260627T160000",
+        "end": "20260627T180000",
+        "summary": "Panama vs England",
+        "description": "Group L",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "20260627T160000-CROATIvGHANA@worldcup2026",
+        "start": "20260627T160000",
+        "end": "20260627T180000",
+        "summary": "Croatia vs Ghana",
+        "description": "Group L",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "R32-73@worldcup2026",
+        "start": "20260628T140000",
+        "end": "20260628T160000",
+        "summary": "2nd Group A vs 2nd Group B",
+        "description": "Round of 32",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "R32-74@worldcup2026",
+        "start": "20260629T153000",
+        "end": "20260629T173000",
+        "summary": "1st Group E vs 3rd Group A/B/C/D/F",
+        "description": "Round of 32",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "R32-75@worldcup2026",
+        "start": "20260629T200000",
+        "end": "20260629T220000",
+        "summary": "1st Group F vs 2nd Group C",
+        "description": "Round of 32",
+        "location": "Monterrey (Guadalupe)"
+    },
+    {
+        "uid": "R32-76@worldcup2026",
+        "start": "20260629T120000",
+        "end": "20260629T140000",
+        "summary": "1st Group C vs 2nd Group F",
+        "description": "Round of 32",
+        "location": "Houston"
+    },
+    {
+        "uid": "R32-77@worldcup2026",
+        "start": "20260630T160000",
+        "end": "20260630T180000",
+        "summary": "1st Group I vs 3rd Group C/D/F/G/H",
+        "description": "Round of 32",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "R32-78@worldcup2026",
+        "start": "20260630T120000",
+        "end": "20260630T140000",
+        "summary": "2nd Group E vs 2nd Group I",
+        "description": "Round of 32",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "R32-79@worldcup2026",
+        "start": "20260630T200000",
+        "end": "20260630T220000",
+        "summary": "1st Group A vs 3rd Group C/E/F/H/I",
+        "description": "Round of 32",
+        "location": "Mexico City"
+    },
+    {
+        "uid": "R32-80@worldcup2026",
+        "start": "20260701T110000",
+        "end": "20260701T130000",
+        "summary": "1st Group L vs 3rd Group E/H/I/J/K",
+        "description": "Round of 32",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "R32-81@worldcup2026",
+        "start": "20260701T190000",
+        "end": "20260701T210000",
+        "summary": "1st Group D vs 3rd Group B/E/F/I/J",
+        "description": "Round of 32",
+        "location": "San Francisco Bay Area (Santa Clara)"
+    },
+    {
+        "uid": "R32-82@worldcup2026",
+        "start": "20260701T150000",
+        "end": "20260701T170000",
+        "summary": "1st Group G vs 3rd Group A/E/H/I/J",
+        "description": "Round of 32",
+        "location": "Seattle"
+    },
+    {
+        "uid": "R32-83@worldcup2026",
+        "start": "20260702T180000",
+        "end": "20260702T200000",
+        "summary": "2nd Group K vs 2nd Group L",
+        "description": "Round of 32",
+        "location": "Toronto"
+    },
+    {
+        "uid": "R32-84@worldcup2026",
+        "start": "20260702T140000",
+        "end": "20260702T160000",
+        "summary": "1st Group H vs 2nd Group J",
+        "description": "Round of 32",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "R32-85@worldcup2026",
+        "start": "20260702T220000",
+        "end": "20260703T000000",
+        "summary": "1st Group B vs 3rd Group E/F/G/I/J",
+        "description": "Round of 32",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "R32-86@worldcup2026",
+        "start": "20260703T170000",
+        "end": "20260703T190000",
+        "summary": "1st Group J vs 2nd Group H",
+        "description": "Round of 32",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "R32-87@worldcup2026",
+        "start": "20260703T203000",
+        "end": "20260703T223000",
+        "summary": "1st Group K vs 3rd Group D/E/I/J/L",
+        "description": "Round of 32",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "R32-88@worldcup2026",
+        "start": "20260703T130000",
+        "end": "20260703T150000",
+        "summary": "2nd Group D vs 2nd Group G",
+        "description": "Round of 32",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "R16-89@worldcup2026",
+        "start": "20260704T160000",
+        "end": "20260704T180000",
+        "summary": "Winner Match 74 vs Winner Match 77",
+        "description": "Round of 16",
+        "location": "Philadelphia"
+    },
+    {
+        "uid": "R16-90@worldcup2026",
+        "start": "20260704T120000",
+        "end": "20260704T140000",
+        "summary": "Winner Match 73 vs Winner Match 75",
+        "description": "Round of 16",
+        "location": "Houston"
+    },
+    {
+        "uid": "R16-91@worldcup2026",
+        "start": "20260705T150000",
+        "end": "20260705T170000",
+        "summary": "Winner Match 76 vs Winner Match 78",
+        "description": "Round of 16",
+        "location": "New York/New Jersey (East Rutherford)"
+    },
+    {
+        "uid": "R16-92@worldcup2026",
+        "start": "20260705T190000",
+        "end": "20260705T210000",
+        "summary": "Winner Match 79 vs Winner Match 80",
+        "description": "Round of 16",
+        "location": "Mexico City"
+    },
+    {
+        "uid": "R16-93@worldcup2026",
+        "start": "20260706T140000",
+        "end": "20260706T160000",
+        "summary": "Winner Match 83 vs Winner Match 84",
+        "description": "Round of 16",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "R16-94@worldcup2026",
+        "start": "20260706T190000",
+        "end": "20260706T210000",
+        "summary": "Winner Match 81 vs Winner Match 82",
+        "description": "Round of 16",
+        "location": "Seattle"
+    },
+    {
+        "uid": "R16-95@worldcup2026",
+        "start": "20260707T110000",
+        "end": "20260707T130000",
+        "summary": "Winner Match 86 vs Winner Match 88",
+        "description": "Round of 16",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "R16-96@worldcup2026",
+        "start": "20260707T150000",
+        "end": "20260707T170000",
+        "summary": "Winner Match 85 vs Winner Match 87",
+        "description": "Round of 16",
+        "location": "Vancouver"
+    },
+    {
+        "uid": "QF-97@worldcup2026",
+        "start": "20260709T150000",
+        "end": "20260709T170000",
+        "summary": "Winner Match 89 vs Winner Match 90",
+        "description": "Quarter-final",
+        "location": "Boston (Foxborough)"
+    },
+    {
+        "uid": "QF-98@worldcup2026",
+        "start": "20260710T140000",
+        "end": "20260710T160000",
+        "summary": "Winner Match 93 vs Winner Match 94",
+        "description": "Quarter-final",
+        "location": "Los Angeles (Inglewood)"
+    },
+    {
+        "uid": "QF-99@worldcup2026",
+        "start": "20260711T160000",
+        "end": "20260711T180000",
+        "summary": "Winner Match 91 vs Winner Match 92",
+        "description": "Quarter-final",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "QF-100@worldcup2026",
+        "start": "20260711T200000",
+        "end": "20260711T220000",
+        "summary": "Winner Match 95 vs Winner Match 96",
+        "description": "Quarter-final",
+        "location": "Kansas City"
+    },
+    {
+        "uid": "SF-101@worldcup2026",
+        "start": "20260714T140000",
+        "end": "20260714T160000",
+        "summary": "Winner Match 97 vs Winner Match 98",
+        "description": "Semi-final",
+        "location": "Dallas (Arlington)"
+    },
+    {
+        "uid": "SF-102@worldcup2026",
+        "start": "20260715T140000",
+        "end": "20260715T160000",
+        "summary": "Winner Match 99 vs Winner Match 100",
+        "description": "Semi-final",
+        "location": "Atlanta"
+    },
+    {
+        "uid": "3RD@worldcup2026",
+        "start": "20260718T160000",
+        "end": "20260718T180000",
+        "summary": "Loser Match 101 vs Loser Match 102",
+        "description": "Match for third place",
+        "location": "Miami (Miami Gardens)"
+    },
+    {
+        "uid": "FINAL@worldcup2026",
+        "start": "20260719T140000",
+        "end": "20260719T160000",
+        "summary": "Winner Match 101 vs Winner Match 102",
+        "description": "Final",
+        "location": "New York/New Jersey (East Rutherford)"
+    }
+]
