@@ -141,7 +141,7 @@ export function renderLanding(feedUrl) {
                     const el = this;
                     el.dataset.original = el.dataset.original || el.textContent;
                     el.textContent = 'Copied!';
-                    setTimeout(() => el.textContent = el.dataset.original, 2000);
+                    setTimeout(() => el.textContent = el.dataset.original, 2100);
                 });
             ">${safeFeedUrl}</button>
 
@@ -157,7 +157,7 @@ export function renderLanding(feedUrl) {
                     const el = this;
                     el.dataset.original = el.dataset.original || el.textContent;
                     el.textContent = 'Copied!';
-                    setTimeout(() => el.textContent = el.dataset.original, 2000);
+                    setTimeout(() => el.textContent = el.dataset.original, 2100);
                 });
             ">${safeFeedUrl}</button>
 
