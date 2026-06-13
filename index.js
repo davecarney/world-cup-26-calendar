@@ -23,7 +23,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/world-cup.ics', async (req, res) => {
-    console.log('ICS requested at', new Date());
+    console.log('ICS requested at', new Date(), 'from', req.ip);
 
     try {
         const ics = await generateCalendar();
