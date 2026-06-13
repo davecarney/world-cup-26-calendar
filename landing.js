@@ -130,10 +130,10 @@ export function renderLanding(feedUrl) {
 
             <h2>Subscribe on iPhone or iPad</h2>
             <ol>
-                <li>Open <strong>Settings</strong> and scroll down to <strong>Calendar</strong>.</li>
-                <li>Tap <strong>Accounts → Add Account → Other</strong>.</li>
+                <li>Open <strong>Settings</strong> and scroll down to <strong>Apps</strong>, then <strong>Calendar</strong>.</li>
+                <li>Tap <strong>Calendar Accounts → Add Account → Other</strong>.</li>
                 <li>Tap <strong>Add Subscribed Calendar</strong>.</li>
-                <li>Tap to copy, then paste the feed URL below and tap <strong>Next → Save</strong>.</li>
+                <li>Tap to copy, then paste the feed URL below in the "Server" field and tap <strong>Next → Save</strong>.</li>
             </ol>
 
             <button class="feed-url" onclick="
