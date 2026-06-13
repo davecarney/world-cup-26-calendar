@@ -104,27 +104,29 @@ function mapGameToMatch(game, stadiumMap) {
         start,
         end,
         summary: buildSummary(home, away, game.home_score, game.away_score, game.finished),
-        description: makeDescription(game),
+        description: makeDescription(game, home, away, game.home_score, game.away_score, game.finished),
         location: stadium?.city_en ?? 'TBD',
     };
 }
 
 function buildSummary(home, away, homeScore, awayScore, finished) {
-    if (finished !== 'TRUE') {
-        return `${home} vs ${away}`;
-    }
-
-    return `${home} ${homeScore} vs ${away} ${awayScore}`;
+    return `${home} vs ${away}`;
 }
 
-function makeDescription(game) {
+function makeDescription(game, home, away, homeScore, awayScore, finished) {
     const description = TYPE_DESCRIPTIONS[game.type];
+    const roundLabel = typeof description === 'function'
+        ? description(game)
+        : (description ?? game.group);
 
-    if (typeof description === 'function') {
-        return description(game);
+    if (finished !== 'TRUE') {
+        return roundLabel;
     }
 
-    return description ?? game.group;
+    const homeLabel = homeScore > awayScore ? `${home} ${homeScore} (W)` : `${home} ${homeScore}`;
+    const awayLabel = awayScore > homeScore ? `${away} ${awayScore} (W)` : `${away} ${awayScore}`;
+
+    return `${roundLabel}\nResult:\n${homeLabel} vs ${awayLabel}`;
 }
 
 function makeUid(game, start, home, away) {

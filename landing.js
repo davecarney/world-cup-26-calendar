@@ -88,6 +88,7 @@ export function renderLanding(feedUrl) {
 
         .feed-url {
             display: block;
+            width: 100%;
             margin: 1rem 0;
             padding: 0.85rem 1rem;
             background: var(--code-bg);
@@ -96,6 +97,15 @@ export function renderLanding(feedUrl) {
             font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
             font-size: 0.9rem;
             word-break: break-all;
+            text-align: left;
+            color: var(--text);
+            cursor: pointer;
+            transition: border-color 0.15s, background 0.15s;
+        }
+
+        .feed-url:hover {
+            border-color: var(--accent);
+            background: var(--card);
         }
 
         .note {
@@ -118,14 +128,38 @@ export function renderLanding(feedUrl) {
             <h1>World Cup 2026 Calendar</h1>
             <p class="lead">Subscribe once in Calendar and every match stays up to date automatically.</p>
 
+            <h2>Subscribe on iPhone or iPad</h2>
+            <ol>
+                <li>Open <strong>Settings</strong> and scroll down to <strong>Calendar</strong>.</li>
+                <li>Tap <strong>Accounts → Add Account → Other</strong>.</li>
+                <li>Tap <strong>Add Subscribed Calendar</strong>.</li>
+                <li>Tap to copy, then paste the feed URL below and tap <strong>Next → Save</strong>.</li>
+            </ol>
+
+            <button class="feed-url" onclick="
+                navigator.clipboard.writeText('${safeFeedUrl}').then(() => {
+                    const el = this;
+                    el.dataset.original = el.dataset.original || el.textContent;
+                    el.textContent = 'Copied!';
+                    setTimeout(() => el.textContent = el.dataset.original, 2000);
+                });
+            ">${safeFeedUrl}</button>
+
             <h2>Subscribe in Calendar on Mac</h2>
             <ol>
                 <li>Open the <strong>Calendar</strong> app.</li>
                 <li>Choose <strong>File → New Calendar Subscription…</strong> from the menu bar.</li>
-                <li>Paste this feed URL and click <strong>Subscribe</strong>:</li>
+                <li>Click to copy, then Paste this feed URL and click <strong>Subscribe</strong>:</li>
             </ol>
 
-            <code class="feed-url">${safeFeedUrl}</code>
+            <button class="feed-url" onclick="
+                navigator.clipboard.writeText('${safeFeedUrl}').then(() => {
+                    const el = this;
+                    el.dataset.original = el.dataset.original || el.textContent;
+                    el.textContent = 'Copied!';
+                    setTimeout(() => el.textContent = el.dataset.original, 2000);
+                });
+            ">${safeFeedUrl}</button>
 
             <ol start="4">
                 <li>Name the calendar if you like, then click <strong>OK</strong>.</li>
